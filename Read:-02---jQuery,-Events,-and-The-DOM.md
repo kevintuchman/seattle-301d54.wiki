@@ -17,3 +17,5 @@
 * jQuery selection or matched set: selecting one or more elements results in a jQuery object is returned
 
 * Position of <script> elements affect web page load time.
+
+* DOM: **D**ocument **O**bject **M**odel: helps show the flow of HTML.
