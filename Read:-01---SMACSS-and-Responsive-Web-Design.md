@@ -15,4 +15,16 @@
 
 * A lot of websites are built like grids
 
+* SMACSS categorizes by five types:
 
+1. Base (contains default e.g. single element selectors)
+
+2. Layout (divides the web page to sections 
+
+3. Module (reusable part, like sidebar)
+
+4. State (describe how layout or module looks in a particular state e.g. explains how the web page look like on a phone screen)
+
+5. Theme (describe how layout or module looks; rarely used)
+
+* media queries: describe how code should look like under certain criteria, like different screen size 
