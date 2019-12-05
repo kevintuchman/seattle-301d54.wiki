@@ -6,7 +6,7 @@
 
 * float, display, inline-block, and a few others don't have any effect on grid
 
-* holy grail
+* holy grail: a page with a header and footer and top and bottom; content section on the left and right; with a main in between all four.
 
 Character classes
 
